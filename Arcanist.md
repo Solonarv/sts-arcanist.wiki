@@ -25,24 +25,4 @@ There are several new keywords related to layers:
 
 ## Cards
 
-### Attacks
-
-| Name | Rarity | Cost | Description |
-|------|--------|------|-------------|
-| Strike | Basic | 1 | Deal 6(9) damage. |
-| Detonate Barrier | Rare | 2 | **Unravel** all your barrier layers, dealing 10(14) damage to ALL enemies for each layer. |
-
-### Skills
-
-| Name | Rarity | Cost | Description |
-|------|--------|------|-------------|
-| Defend | Basic | 1 | Gain 5(8) Block. |
-| Insulate | Basic | 1 | Gain 6(9) Block. **Weave** 1 Dampening Layer. |
-| Perfect Defense | Uncommon | 2 | **Weave** 1(2) Inviolable Layer. |
-| Gleaming Armor | Common | 2 | Gain 8(11) Block. **Emit** 1 Reflective Layer. |
-
-### Powers
-
-| Name | Rarity | Cost | Description |
-|------|--------|------|-------------|
-| Scavenge Energy | Common | 1 | Whenever you **Reabsorb** a layer, gain 1(2) Block. Whenever you **Unravel** a layer, deal 3(4) damage to ALL enemies. |
+Moved to [Google Sheets](https://docs.google.com/spreadsheets/d/1NkPX2c8K8Xw-nrdvtKsBrDL1SbFa12os74FFLkk6z2E/edit?usp=sharing).
